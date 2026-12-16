@@ -25,7 +25,7 @@ def asset_url(path):
 def page(title,body,path='/',photo=False,description=None):
  nav=[('About','/#about'),('Publications','/#publications'),('Photography','/photography/'),('CV',CV)]
  navigation=''.join(link(label,url,'nav-link'+(' active' if (photo and label=='Photography') or (path=='/publications/' and label=='Publications') else '')) for label,url in nav)
- description=description or 'Gantavya Bhatt — PhD candidate at the University of Washington, Seattle. Research on data efficiency, large-scale models, and submodular optimization.'
+ description=description or f'{D["name"]}, {D["role"]}, {D["affiliation"]}. Research on data-efficient training and inference for large-scale models using submodular optimization.'
  rendered=f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{E(title)} · Gantavya Bhatt</title><meta name="description" content="{E(description)}">
@@ -47,11 +47,12 @@ def img(src,alt,cls='',eager=False,sizes=None):
  srcset=', '.join('/'+v['path']+' '+str(v['width'])+'w' for v in variants)
  return f'<img src="/{E(fallback["path"])}" srcset="{E(srcset)}" sizes="{E(sizes)}" width="{meta["width"]}" height="{meta["height"]}" data-original-src="/{E(src)}" alt="{E(alt)}" class="{cls}" loading="{"eager" if eager else "lazy"}" decoding="async"'+(' fetchpriority="high"' if eager else '')+'>'
 # Biography remains from the original public site; publications use the verified catalog.
-bio=D['biography'];social=[]
+bio=''.join(f'<p>{paragraph}</p>' for paragraph in D['biography'])
+social=[]
 for s in D['social']:
  label={'LinkedIN':'LinkedIn'}.get(s['label'],s['label'])
  social.append(link(E(label), CV if label=='CV' else s['url']))
-hero=f'''<section class="profile wrap" id="about"><aside class="profile-aside">{img(D['profile_image'],'Gantavya Bhatt','portrait',True)}<div class="social-links" aria-label="Professional profiles">{''.join(social)}</div></aside><div class="profile-copy"><h1>Gantavya Bhatt</h1><p class="affiliation">PhD candidate · University of Washington, Seattle</p><div class="biography" id="research"><p>{bio[0]}</p><p class="job-market">{bio[1]}</p><p>{bio[2]}</p></div></div></section>'''
+hero=f'''<section class="profile wrap" id="about"><aside class="profile-aside">{img(D['profile_image'],'Gantavya Bhatt','portrait',True)}<div class="social-links" aria-label="Professional profiles">{''.join(social)}</div></aside><div class="profile-copy"><h1>Gantavya Bhatt</h1><p class="affiliation">{E(D["role"])} · {E(D["affiliation"])}</p><div class="biography" id="research">{bio}</div></div></section>'''
 news=''
 for n in D['news']:
  match=re.match(r'\[([^\]]+)\]\s*(.*)',n['html']); date=match[1] if match else '';text=match[2] if match else n['html']

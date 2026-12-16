@@ -2,7 +2,7 @@
   "name": "Gantavya Bhatt",
   "url": "https://bhattg.github.io/",
   "email": "gbhatt2@uw.edu",
-  "role": "PhD candidate",
+  "role": "PhD",
   "affiliation": "University of Washington, Seattle",
   "profile_image": "assets/images/5b19fc65dc371471.jpg",
   "landscape_image": "assets/images/d0b6324da9cbadfc.jpg",
@@ -30,14 +30,19 @@
   ],
   "cv": "assets/gantavya-bhatt-cv.pdf",
   "biography": [
-    "I am a final year PhD candidate at the University of Washington, Seattle, where I am working with <a href=\"https://people.ece.uw.edu/bilmes\">Prof. Jeffery A. Bilmes</a>. I like to work on improving the data efficiency of large-scale models for both training and inference using submodular optimization. In Summer&#x27;25, I interned at NVIDIA - Applied Deep Learning Research, working with <a href=\"https://scholar.google.com/citations?user=62ElavIAAAAJ&amp;hl=en\">Mohammad Shoeybi</a> and <a href=\"https://sites.google.com/view/mostofa-patwary\">Mostafa Patwary</a>. In summer &#x27;24, I interned at NVIDIA&#x27;s Applied Deep Learning Research Team with <a href=\"https://rafaelvalle.github.io/\">Rafael Valle</a> and <a href=\"https://scholar.google.com/citations?user=4x3DhzAAAAAJ&amp;hl=en\">Kevin Shih</a>.",
-    "I am on the Industry Job Market. If you think I can be a good fit for your research roles, please don&#x27;t hesitate to reach out!",
-    "Before joining the PhD program, I completed my undergraduate degree at IIT Delhi, in Electrical Engineering, where I worked with <a href=\"http://web.iitd.ac.in/~sumeet/\">Dr Sumeet Agarwal</a> and <a href=\"https://eecs.iisc.ac.in/people/prathosh-a-p/\">Dr Prathosh AP</a>. I&#x27;m also an avid photographer (Checkout my <a href=\"https://unsplash.com/@gbhatt_2\">Unsplash</a>) and hiker! When not working, I can be found messing around with my camera, Google Earth, or hiking in North Cascades National Park."
+    "I received my PhD from the University of Washington, Seattle, where I was fortunate to be advised by <a href=\"https://people.ece.uw.edu/bilmes\">Prof. Jeff Bilmes</a>. I use submodular optimization to improve the data efficiency of large-scale models during training and inference.",
+    "I earned my undergraduate degree in electrical engineering at IIT Delhi, where I worked with <a href=\"http://web.iitd.ac.in/~sumeet/\">Dr. Sumeet Agarwal</a> and <a href=\"https://eecs.iisc.ac.in/people/prathosh-a-p/\">Dr. Prathosh AP</a>.",
+    "I spent two summers with NVIDIA’s Applied Deep Learning Research team, working with <a href=\"https://scholar.google.com/citations?user=62ElavIAAAAJ&amp;hl=en\">Mohammad Shoeybi</a>, <a href=\"https://sites.google.com/view/mostofa-patwary\">Mostafa Patwary</a>, <a href=\"https://rafaelvalle.github.io/\">Rafael Valle</a>, and <a href=\"https://scholar.google.com/citations?user=4x3DhzAAAAAJ&amp;hl=en\">Kevin Shih</a>. I also spent a summer at DatologyAI working with <a href=\"https://scholar.google.com/citations?user=UreckXYAAAAJ&amp;hl=en\">David Schwab</a> and <a href=\"https://lukemerrick.com/\">Luke Merrick</a>.",
+    "I’m also an avid <a href=\"https://unsplash.com/@gbhatt_2\">photographer</a> and hiker! When I’m not working, you can find me playing with my camera, exploring Google Earth, or hiking in North Cascades National Park."
   ],
   "news": [
     {
-      "text": "[May 2026] I've passed my candidacy exam, and I am on the Industry Job Market!",
-      "html": "[May 2026] I&#x27;ve passed my candidacy exam, and I am on the Industry Job Market!"
+      "text": "[Dec 2026] I've defended my PhD!",
+      "html": "[Dec 2026] I&#x27;ve defended my PhD!"
+    },
+    {
+      "text": "[May 2026] I've passed my candidacy exam!",
+      "html": "[May 2026] I&#x27;ve passed my candidacy exam!"
     },
     {
       "text": "[May 2026] Excited about new work on a new class of submodular functions.",
